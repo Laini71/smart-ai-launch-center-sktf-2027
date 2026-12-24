@@ -1,0 +1,56 @@
+SMART AI LAUNCH CENTER SKTF 2027 — V1.0
+Sekolah Kebangsaan Tun Fuad, Kunak
+TOGETHER WE RISE
+
+A. CUBA PORTAL PADA LAPTOP
+1. Ekstrak keseluruhan fail ZIP (klik kanan > Extract All / Ekstrak Semua).
+2. Buka index.html di dalam folder yang diekstrak dengan Chrome atau Edge.
+3. Klik Buka sistem pada pilihan:
+   - Pelancaran Umum: SMART AI PALM LAUNCH SKTF V3.2.
+   - Amalan Guru Penyayang: SMART AI GURU PENYAYANG SKTF V1.1.
+   Kedua-duanya membuka fail sistem berasingan dalam tab baharu.
+4. Empat kad lain ialah ruang pintasan program, belum mempunyai sistem khas.
+   Gunakan Pelancaran Umum untuk gimik program lain buat sementara waktu.
+5. Klik Edit untuk menetapkan URL sistem asal yang sudah diterbitkan. Gunakan
+   pautan HTTPS sebenar, bukan URL contoh.
+6. Klik Tambah program jika mahu menambah program baharu. Tetapan disimpan
+   pada pelayar yang sedang digunakan (jika localStorage dibenarkan).
+7. Urus pautan > Eksport tetapan untuk menyimpan sandaran JSON.
+   Urus pautan > Import tetapan pada peranti lain untuk membawa tetapan tersebut.
+   Pulihkan lalai mengembalikan enam kad asal dan menggantikan tetapan tempatan.
+   Memadam pintasan tidak memadam fail/repo sistem yang dipautkan.
+
+B. TERBITKAN PORTAL (JIKA MAHU)
+1. Gunakan repositori GitHub baharu, contohnya smart-ai-launch-center-sktf-2027.
+   JANGAN gunakan atau timpa repositori sistem pelancaran asal.
+2. Muat naik SEMUA kandungan ZIP yang telah diekstrak, kekalkan struktur folder:
+     index.html
+     logo-sktf.png
+     programs/pelancaran-umum/index.html
+     programs/guru-penyayang/index.html
+     PANDUAN.txt
+3. Dalam Settings > Pages, terbitkan daripada branch main, folder root.
+4. Selepas GitHub memberikan URL HTTPS, buka URL tersebut pada laptop dan iPad.
+   Jika bos sudah ada pautan gimik sebenar, gunakan Edit untuk memaut kepadanya.
+5. Portal tidak memerlukan akaun admin. Urus pautan adalah tetapan tempatan,
+   bukan kawalan akses atau sistem log masuk. Perubahan tetapan pada satu
+   peranti tidak automatik dikongsi kepada semua pengguna.
+6. Portal itu sendiri berfungsi tanpa pustaka luar. Namun kedua-dua enjin gimik
+   sedia ada memerlukan HTTPS dan internet untuk imbasan kamera AI/PeerJS
+   (pustaka model dan perkhidmatan isyarat pihak ketiga).
+7. Uji setiap sistem dan sambungan kamera pada Safari iPad sebelum majlis.
+   Pusat akses tidak menjalankan imbasan sendiri; ia hanya membuka sistem.
+
+C. KEKALKAN SISTEM LAMA
+- Pakej ini menyertakan salinan HTML V3.2 dan V1.1 yang tidak diubah kodnya.
+- Salinan fail dalam subfolder BUKAN naik taraf atau penulisan semula sistem asal.
+- Fail Library dan repositori asal tidak ditimpa.
+- Jika kelak sistem baharu dihos secara berasingan, cukup tambah URL ke portal;
+  membina atau menyelenggara sistem baharu tidak mengubah sistem lain.
+
+D. UJIAN
+- Sintaks JavaScript portal dan simulasi logik kad, carian, tambah/edit, simpan,
+  pengesahan URL, dan pulihkan tetapan lalai telah lulus.
+- Fail sumber dalam ZIP dibandingkan bait demi bait dengan salinan rujukan.
+- Portal belum diterbitkan. Paparan pelayar fizikal dan sambungan kamera iPad
+  perlu diuji secara langsung selepas ekstrak/terbitkan.
